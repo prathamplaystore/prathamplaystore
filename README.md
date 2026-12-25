@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I build small, useful things: a daily game and a couple of tools that grew out of problems on one
+I build small, useful things: a daily game and a few tools that grew out of problems on one
 home PC. **[See them all on one page →](https://prathamplaystore.github.io/)**
 
 <a href="https://sloppd.vercel.app/"><img src="img/sloppd.png" alt="sloppd daily puzzle" width="260" align="right"></a>
@@ -18,6 +18,11 @@ LM Studio, Ollama and ComfyUI. Windows, Python, open source.
 #### 🖼️ [photo-dedupe](https://github.com/prathamplaystore/photo-dedupe): *find the copies before you format the drive*
 Exact and near-duplicate photos and videos across drives, with a report of what to keep and why.
 It never deletes anything. Found 10 GB of duplicates on its first real run. Python, open source.
+
+#### 🛠️ [claude-setup](https://github.com/prathamplaystore/claude-setup): *one command to get any project ready for Claude Code*
+Type `/setup` and it detects the stack, writes CLAUDE.md, and adds a step-by-step workflow
+(scope, plan, build, review, QA, security, ship) with independent review agents, a format hook
+and a private GitHub backup. Open source.
 
 <br clear="right">
 
