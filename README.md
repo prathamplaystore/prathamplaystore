@@ -10,7 +10,7 @@ A daily one-minute game. Four entries a day (answers, drawings, artwork, web pag
 AI and one by a person. Find the human. Then rate three real AI stories **Ace**, **Ass** or
 **Acid**. No account needed. **[Play today's puzzle](https://sloppd.vercel.app/)**
 
-#### 🎮 [ai-governor](https://github.com/prathamplaystore/ai-governor): *the GPU, shared fairly*
+#### 🎮 [pc-gpu-governor](https://github.com/prathamplaystore/pc-gpu-governor): *the GPU, shared fairly*
 Your local AI model gets the graphics card whenever nobody else needs it, and steps aside the moment
 a game, a render, another GPU program or another person at the PC does. Works with llama.cpp,
 LM Studio, Ollama and ComfyUI. Windows, Python, open source.
