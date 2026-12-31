@@ -32,9 +32,12 @@ Your local AI model gets the graphics card whenever nobody else needs it, and st
 a game, a render, another GPU program or another person at the PC does. Works with llama.cpp,
 LM Studio, Ollama and ComfyUI. Windows, Python, open source.
 
-#### 🖼️ [photo-dedupe](https://github.com/prathamplaystore/photo-dedupe): *find the copies before you format the drive*
-Exact and near-duplicate photos and videos across drives, with a report of what to keep and why.
-It never deletes anything. Found 10 GB of duplicates on its first real run. Python, open source.
+#### 🖼️ [photo-dedupe](https://github.com/prathamplaystore/photo-dedupe): *clean up duplicate photos, safely*
+Clean up duplicate photos safely: a free Mac and Windows app, no terminal needed. Never deletes;
+everything can be undone. It finds exact copies and smaller WhatsApp copies, shows them side by side
+and says what to keep. Found 10 GB of duplicates on its first real run. 100% offline, open source.
+**[Download for Mac or Windows](https://github.com/prathamplaystore/photo-dedupe/releases/latest)** ·
+<sub>[CLI version (v1)](https://github.com/prathamplaystore/photo-dedupe/releases/tag/v1.0.0)</sub>
 
 #### 📺 [Tv-Tizen-Guideup](https://github.com/prathamplaystore/Tv-Tizen-Guideup): *one home screen for every streaming app*
 A custom guide for a Samsung Frame TV (Tizen): what each person is in the middle of, picks for
