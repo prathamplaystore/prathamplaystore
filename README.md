@@ -12,18 +12,6 @@ A daily one-minute game. Four entries a day (answers, drawings, artwork, web pag
 AI and one by a person. Find the human. Then rate three real AI stories **Ace**, **Ass** or
 **Acid**. No account needed. **[Play today's puzzle](https://sloppd.vercel.app/)**
 
-### 🤖 Skills for AI coding
-
-For Claude Code, Codex, Antigravity and other coding agents.
-
-#### 🛠️ [claude-setup](https://github.com/prathamplaystore/claude-setup): *one command to get any project ready for AI coding*
-Type `/setup` and it detects the stack, writes CLAUDE.md and AGENTS.md, and adds a step-by-step workflow
-(scope, plan, build, check, ship). `/check` runs review, QA and security as separate agents in parallel, so
-nothing marks its own homework. Plus `/audit` clean-ups, a format hook and `/setup help`. Open source.
-
-#### 🗺️ [pratexplain](https://github.com/prathamplaystore/pratexplain): *see what your AI coder actually built*
-Turns a codebase or PRD into one local HTML report for a product manager: C4 diagrams, an as-built map,
-sequence, data and state diagrams, PRD vs built, and questions to ask your AI coder under each one. Open source.
 
 ### 🏠 For the home
 
@@ -43,6 +31,19 @@ and says what to keep. Found 10 GB of duplicates on its first real run. 100% off
 A custom guide for a Samsung Frame TV (Tizen): what each person is in the middle of, picks for
 them, their YouTube and watchlists, and every app, on one remote-friendly screen. Picks come from
 TMDB, filtered to what streams on the apps you have. JavaScript and Python, open source.
+
+### 🤖 Skills for AI coding
+
+For Claude Code, Codex, Antigravity and other coding agents.
+
+#### 🛠️ [claude-setup](https://github.com/prathamplaystore/claude-setup): *one command to get any project ready for AI coding*
+Type `/setup` and it detects the stack, writes CLAUDE.md and AGENTS.md, and adds a step-by-step workflow
+(scope, plan, build, check, ship). `/check` runs review, QA and security as separate agents in parallel, so
+nothing marks its own homework. Plus `/audit` clean-ups, a format hook and `/setup help`. Open source.
+
+#### 🗺️ [pratexplain](https://github.com/prathamplaystore/pratexplain): *see what your AI coder actually built*
+Turns a codebase or PRD into one local HTML report for a product manager: C4 diagrams, an as-built map,
+sequence, data and state diagrams, PRD vs built, and questions to ask your AI coder under each one. Open source.
 
 <br clear="right">
 
