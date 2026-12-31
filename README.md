@@ -32,7 +32,7 @@ Your local AI model gets the graphics card whenever nobody else needs it, and st
 a game, a render, another GPU program or another person at the PC does. Works with llama.cpp,
 LM Studio, Ollama and ComfyUI. Windows, Python, open source.
 
-#### 🖼️ [photo-dedupe](https://github.com/prathamplaystore/photo-dedupe): *clean up duplicate photos, safely*
+#### 🖼️ [photodedupe (exact and similar - fully offline duplicate finder)](https://github.com/prathamplaystore/photo-dedupe)
 Clean up duplicate photos safely: a free Mac and Windows app, no terminal needed. Never deletes;
 everything can be undone. It finds exact copies and smaller WhatsApp copies, shows them side by side
 and says what to keep. Found 10 GB of duplicates on its first real run. 100% offline, open source.
